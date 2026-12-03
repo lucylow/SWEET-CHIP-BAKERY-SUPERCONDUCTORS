@@ -1,7 +1,4 @@
-# SWEET-CHIP-BAKERY-SUPERCONDUCTORS
-
-
-# 🍪 SWEET CHIP BAKERY: THE HEARTBREAK PROTOCOL
+# 🍪 SWEET-CHIP-BAKERY-SUPERCONDUCTORS
 ## A Superconductivity, Quantum Physics & Electrical Engineering Educational Game
 
 <p align="center">
@@ -14,6 +11,8 @@
 
 </p>
 
+
+![](https://github.com/lucylow/SWEET-CHIP-BAKERY-SUPERCONDUCTORS/blob/main/Sweet%20Chip%20Bakery_%20Heartbreak%20Protocol.png?raw=true)
 ---
 
 # TABLE OF CONTENTS
